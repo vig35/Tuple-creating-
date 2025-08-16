@@ -1,0 +1,11 @@
+tuo=tuple('jacky')
+
+print(tuo)
+
+tu=tuple([1,2,3,4,])
+
+print(tu)
+
+print(type(tuo))
+
+print(type(tu))
